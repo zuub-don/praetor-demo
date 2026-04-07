@@ -1,0 +1,21 @@
+{
+  "name": "praetor-sandbox",
+  "type": "module",
+  "description": "Interactive WASM simulation dashboard for the Praetor Report Graph Kernel",
+  "version": "0.1.0",
+  "license": "BUSL-1.1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/copyleftdev/praetor"
+  },
+  "files": [
+    "praetor_sandbox_bg.wasm",
+    "praetor_sandbox.js",
+    "praetor_sandbox.d.ts"
+  ],
+  "main": "praetor_sandbox.js",
+  "types": "praetor_sandbox.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
